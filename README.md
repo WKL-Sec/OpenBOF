@@ -1,29 +1,31 @@
-# BOF Registry
+# OpenBOF
 
-A community maintained repository of Beacon Object Files (BOFs) for the offensive security community.
+> A community maintained repository of Beacon Object Files (BOFs) for the offensive security community.
 
 ## Overview
 
-BOF Registry is a centralized collection of Beacon Object Files designed to make BOFs easier to discover, share, and maintain. The goal of this project is to provide a trusted resource where practitioners can find existing BOFs, contribute new capabilities, and collaborate on improving the ecosystem.
+OpenBOF is an open, community driven repository dedicated to collecting, maintaining, and documenting Beacon Object Files (BOFs). Our mission is to provide a centralized resource where security professionals can discover high quality BOFs, contribute new capabilities, and collaborate to strengthen the offensive security ecosystem.
 
-Whether you're a red team operator, security researcher, or developer, this repository aims to simplify access to high quality BOFs while encouraging community contributions and long term maintenance.
+Whether you're a red team operator, security researcher, or developer, OpenBOF is designed to make finding and sharing BOFs simple, consistent, and accessible.
 
-## Goals
+## Mission
 
-- Maintain a centralized collection of publicly available BOFs.
-- Encourage community contributions and collaboration.
-- Improve discoverability through consistent organization and documentation.
-- Preserve attribution and licensing for contributed projects.
-- Provide examples and documentation to help users understand and use each BOF.
+Our goal is to become the definitive community resource for publicly available Beacon Object Files by:
+
+- Maintaining a centralized collection of BOFs.
+- Encouraging community contributions and collaboration.
+- Improving discoverability through consistent organization and documentation.
+- Preserving attribution and licensing for every contribution.
+- Providing clear documentation and examples for each BOF.
 
 ## Repository Structure
 
 ```text
 .
 ├── bofs/
-│   ├── discovery/
 │   ├── credential-access/
 │   ├── defense-evasion/
+│   ├── discovery/
 │   ├── execution/
 │   ├── lateral-movement/
 │   ├── persistence/
@@ -32,33 +34,34 @@ Whether you're a red team operator, security researcher, or developer, this repo
 │   └── ...
 ├── docs/
 ├── examples/
+├── LICENSE
 └── README.md
 ```
 
 ## Contributing
 
-Community contributions are welcome.
+We welcome contributions from the community.
 
-Before submitting a pull request, please ensure:
+Before opening a pull request, please ensure that:
 
 - The BOF is publicly releasable.
-- Documentation includes a description, supported platforms, required arguments, and example usage.
-- The original author is credited.
+- The project includes documentation describing its purpose, supported platforms, arguments, and usage examples.
+- The original author is properly credited.
 - The applicable license is included.
 - The BOF has been tested and builds successfully.
 
-Please open an issue to discuss significant additions or changes before submitting a large pull request.
+If you're planning a significant addition or structural change, consider opening an issue first to discuss the proposal.
 
 ## Attribution
 
-This repository serves as a centralized index and collection of community developed BOFs. Unless otherwise noted, all intellectual property remains with the original authors. Please respect the license associated with each individual project.
+OpenBOF is built on the work of the offensive security community. Every effort is made to preserve original authorship and licensing. Contributors retain ownership of their work, and users should review the license accompanying each BOF before use or redistribution.
 
 ## License
 
-This repository is licensed under the MIT License.
+The OpenBOF repository is licensed under the MIT License.
 
-Individual BOFs may be distributed under different licenses. Refer to the license accompanying each BOF before using or redistributing it.
+Individual BOFs may be distributed under different licenses. Unless otherwise noted, the original license for each BOF remains in effect.
 
 ## Disclaimer
 
-This project is intended for authorized security testing, research, and educational purposes only. Users are responsible for ensuring their activities comply with all applicable laws, regulations, and organizational policies. The maintainers assume no responsibility for misuse of the software contained within this repository.
+OpenBOF is intended for authorized security testing, research, and educational purposes only. Users are responsible for ensuring their activities comply with applicable laws, regulations, and organizational policies. The maintainers and contributors assume no responsibility for misuse of the software contained within this repository.
