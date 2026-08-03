@@ -1,0 +1,48 @@
+# FTP BOF - Full FTP Client (Reconnaissance)
+# Usage: ftp <server> <username> <password> <command> [arg1] [arg2]
+# Commands: dir, wget, put
+
+alias ftp {
+    local('$barch $path $handle $data $args');
+    
+    if (size(@_) < 5) {
+        berror($1, "Usage: ftp <server> <username> <password> <command> [arg1] [arg2]");
+        berror($1, "Commands: dir, wget, put");
+        berror($1, "Examples:");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous dir");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous dir aspnet_client");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous wget secret.txt");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous wget remote.txt local.txt");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous put localfile.txt");
+        berror($1, "  ftp 10.129.17.79 anonymous anonymous put localfile.txt remote.txt");
+        return;
+    }
+    
+    $barch = barch($1);
+    $path = script_resource("ftp. $+ $barch $+ .o");
+    
+    $handle = openf($path);
+    if ($handle is $null) {
+        berror($1, "Could not open BOF file: $path");
+        return;
+    }
+    
+    $data = readb($handle, -1);
+    closef($handle);
+    
+    $args = bof_pack($1, "z", @_[1]);  # server
+    $args = $args . bof_pack($1, "z", @_[2]);  # username
+    $args = $args . bof_pack($1, "z", @_[3]);  # password
+    $args = $args . bof_pack($1, "z", @_[4]);  # command
+    
+    if (size(@_) >= 6) {
+        $args = $args . bof_pack($1, "z", @_[5]);  # arg1
+    }
+    
+    if (size(@_) >= 7) {
+        $args = $args . bof_pack($1, "z", @_[6]);  # arg2
+    }
+    
+    btask($1, "Running FTP BOF against: " . @_[1]);
+    beacon_inline_execute($1, $data, "go", $args);
+}
