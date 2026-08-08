@@ -1,12 +1,16 @@
 alias trust-enum {
-    local('$bid $server $handle $data $args');
+    local('$bid $barch $handle $data $args $server');
 
     $bid = $1;
+
+    # Determine Beacon architecture
+    $barch = barch($bid);
 
     # Everything after "trust-enum "
     $server = trim(substr($0, 12));
 
-    $handle = openf(script_resource("trust_enum.o"));
+    # Load the appropriate BOF
+    $handle = openf(script_resource("trust_enum. $+ $barch $+ .o"));
     $data   = readb($handle, -1);
     closef($handle);
 
