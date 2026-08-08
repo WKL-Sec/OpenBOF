@@ -3,9 +3,9 @@ Cobalt Strike BOF that enumerates AD domain trusts via `DsEnumerateDomainTrustsW
 
 ## Files
 
-- `trust_enum.c` — source
-- `trust_enum.x64.o` / `trust_enum.x86.o` — compiled objects
-- `trust_enum.cna` — Aggressor script, registers the `trust-enum` command
+- `trust_enum.c` :- source
+- `trust_enum.x64.o` / `trust_enum.x86.o` :- compiled objects
+- `trust_enum.cna` :- Aggressor script, registers the `trust-enum` command
 
 ## Usage
 
