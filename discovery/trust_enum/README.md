@@ -1,5 +1,4 @@
-# trust-enum
-
+# Trust Enum BOF
 Cobalt Strike BOF that enumerates AD domain trusts via `DsEnumerateDomainTrustsW`.
 
 ## Files
