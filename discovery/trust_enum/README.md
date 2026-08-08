@@ -14,6 +14,8 @@ Load `trust_enum.cna` in Cobalt Strike, then:
 ```
 beacon> trust-enum ghost.corp.local
 ```
+<img width="504" height="524" alt="image" src="https://github.com/user-attachments/assets/6ed03689-32a9-4a89-9dae-0b8ca4dcc93f" />
+
 
 ## Output
 
