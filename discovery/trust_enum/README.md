@@ -16,8 +16,6 @@ Load `trust_enum.cna` in Cobalt Strike, then:
 beacon> trust-enum ghost.corp.local
 ```
 
-No argument = current domain. Optional `[server]` targets a specific DC.
-
 ## Output
 
 For each non-primary trust: NetBIOS/DNS name, flags (hex), direction (inbound/outbound), forest membership, and trust attributes (hex).
